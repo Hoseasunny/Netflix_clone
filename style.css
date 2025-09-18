@@ -1,0 +1,106 @@
+body{
+  background-color: black;
+}
+.header{
+  background-color: none;
+  text-align: center;
+  align-content: center;
+}
+nav{
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  align-items: center;
+  color: white;
+}
+.btn{
+  background-color: red;
+  color: white;
+  width: 100px;
+  height: 40px;
+  border-radius: 5px;
+  cursor: pointer;
+ font-weight:bold;
+}
+.btnGet{
+  background-color: red;
+  color: white;
+  width: 100px;
+  height : 40px;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+  text-decoration:bold;
+  border: none;
+}
+input{
+  width: 70%;
+  height:40px;
+  border-radius: 10px;
+  background-color:rgb(249, 246, 245) ;
+}
+.trending{
+  display: flex;
+  overflow-x: auto;
+  gap:15tpx;
+  padding: 10px;
+  scroll-behavior: smooth;
+}
+img{
+  height: 200px;
+  width: 120px;
+  border-radius: 10px;
+  margin: 5px;
+
+}
+.reasons2join{
+  background:linear-gradient(135deg, #483b82, #984155);
+  border-radius: 12px;
+  padding: 10px;
+  margin: 15px;
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+.feature{
+  align-content: center;
+  text-align: center;
+}
+.generaFaq{
+  display: glid;
+  place-items: center;
+
+}
+.FAQbox{
+  background-color: rgb(102, 102, 102);
+  height : 20px;
+  padding: 20px;
+  margin: 10px;
+}
+p,h1,h2,h3{
+  color: white;
+  
+}
+a{
+  text-decoration-color: white;
+  color: white;
+  margin: 5px auto;
+  display: block;/*each goes to a new line*/
+}
+.footer{
+  display: flex;
+  flex-direction: column;/*stack vertically*/
+  align-items: center;
+  justify-content: center;
+  height: auto;
+  padding: 10px;
+}
+.footercolumn{
+margin: 5px 0;
+width: auto;
+height: auto;
+padding: 0;
+
+}
+.footercolumn a:hover{
+  color: white;
+}
